@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <!-- Ubah angka '5' di bawah ini sesuai durasi detik yang diinginkan -->
+    <meta http-equiv="refresh" content="5; url=https://script.google.com/macros/s/AKfycbxzvAm6mIrn3XAUG0osSRhkWFoko1AixWVW68lf2M32dHvzmgYwzXW7fNFc0jW7RZsbBw/exec">
+    <title>Mengalihkan...</title>
+</head>
+<body>
+    <p>Mengalihkan dalam <span id="countdown">4</span> detik...</p>
+    
+    <script>
+        // Atur durasi waktu mundur di sini (dalam detik)
+        let durasi = 4; 
+        const elemenCountdown = document.getElementById('countdown');
+        
+        const timer = setInterval(function() {
+            durasi--;
+            elemenCountdown.textContent = durasi;
+            
+            if (durasi <= 0) {
+                clearInterval(timer);
+            }
+        }, 1000); // Berjalan setiap 1000 milidetik (1 detik)
+    </script>
+</body>
+</html>
